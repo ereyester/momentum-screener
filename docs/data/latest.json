@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 01:08:03",
+  "updated_at": "2026-12-06 11:04:07",
   "total_scanned": 3616,
   "stats": {
-    "us_count": 515,
-    "jp_count": 3101,
-    "avg_score_us": 2.2,
-    "avg_score_jp": -1.8
+    "us_count": 516,
+    "jp_count": 3100,
+    "avg_score_us": 2.24,
+    "avg_score_jp": -1.79
   },
   "usdjpy": 160.93,
   "ranking": [
