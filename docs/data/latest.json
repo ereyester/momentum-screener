@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-10 18:14:23",
+  "updated_at": "2026-12-11 08:48:15",
   "total_scanned": 3619,
   "stats": {
     "us_count": 518,
     "jp_count": 3101,
-    "avg_score_us": 0.86,
-    "avg_score_jp": -0.91
+    "avg_score_us": -2.3,
+    "avg_score_jp": 95253.69
   },
-  "usdjpy": 161.12,
+  "usdjpy": 161.57,
   "ranking": [
     {
       "rank": 1,
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "market": "US",
-      "currency": "USD",
-      "price": 250.36,
-      "day_chg": -2.46,
-      "ret_1m": -0.19,
-      "ret_3m": 73.9,
-      "ret_6m": 404.35,
-      "ret_1y": 762.42,
-      "ytd_chg": 711.28,
-      "rsi": 73.2,
-      "from_ath": -6.93,
-      "vol_ratio": 0.71,
-      "volatility": 0.045,
-      "score": 102.96,
-      "ma5": 252.95,
-      "ma20": 230.26,
-      "ma50": 224.06,
-      "high_52w": 269.0,
-      "low_52w": 29.03
+      "ticker": "3676.T",
+      "name": "デジタルハーツホールディングス",
+      "market": "JP",
+      "currency": "JPY",
+      "price": 3130020864.0,
+      "day_chg": 296684342.09,
+      "ret_1m": 298097125.14,
+      "ret_3m": 296122971.33,
+      "ret_6m": 436543953.56,
+      "ret_1y": 341184627.92,
+      "ytd_chg": 352153980.09,
+      "rsi": 100.0,
+      "from_ath": 0.0,
+      "vol_ratio": 0.0,
+      "volatility": 663406.357,
+      "score": 295384532.17,
+      "ma5": 626005015.2,
+      "ma20": 156502042.35,
+      "ma50": 62601447.96,
+      "high_52w": 3130020864.0,
+      "low_52w": 684.0
     },
     {
       "rank": 2,
@@ -59,6 +59,30 @@
     },
     {
       "rank": 3,
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "market": "US",
+      "currency": "USD",
+      "price": 238.7,
+      "day_chg": -4.66,
+      "ret_1m": -4.02,
+      "ret_3m": 62.72,
+      "ret_6m": 378.26,
+      "ret_1y": 705.6,
+      "ytd_chg": 673.49,
+      "rsi": 65.8,
+      "from_ath": -11.26,
+      "vol_ratio": 0.53,
+      "volatility": 0.046,
+      "score": 92.86,
+      "ma5": 251.49,
+      "ma20": 229.76,
+      "ma50": 224.98,
+      "high_52w": 269.0,
+      "low_52w": 29.46
+    },
+    {
+      "rank": 4,
       "ticker": "4475.T",
       "name": "ＨＥＮＮＧＥ",
       "market": "JP",
@@ -82,7 +106,7 @@
       "low_52w": 886.98
     },
     {
-      "rank": 4,
+      "rank": 5,
       "ticker": "4918.T",
       "name": "アイビー化粧品",
       "market": "JP",
@@ -106,7 +130,7 @@
       "low_52w": 255.0
     },
     {
-      "rank": 5,
+      "rank": 6,
       "ticker": "6532.T",
       "name": "ベイカレント",
       "market": "JP",
@@ -130,7 +154,7 @@
       "low_52w": 3782.32
     },
     {
-      "rank": 6,
+      "rank": 7,
       "ticker": "3858.T",
       "name": "ユビキタスＡＩ",
       "market": "JP",
@@ -154,7 +178,7 @@
       "low_52w": 282.0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "ticker": "6191.T",
       "name": "エアトリ",
       "market": "JP",
@@ -178,7 +202,7 @@
       "low_52w": 593.78
     },
     {
-      "rank": 8,
+      "rank": 9,
       "ticker": "4398.T",
       "name": "ブロードバンドセキュリティ",
       "market": "JP",
@@ -202,7 +226,7 @@
       "low_52w": 1216.0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "ticker": "1853.T",
       "name": "森組",
       "market": "JP",
@@ -226,7 +250,7 @@
       "low_52w": 304.91
     },
     {
-      "rank": 10,
+      "rank": 11,
       "ticker": "7552.T",
       "name": "ハピネット",
       "market": "JP",
@@ -250,7 +274,7 @@
       "low_52w": 2512.19
     },
     {
-      "rank": 11,
+      "rank": 12,
       "ticker": "4565.T",
       "name": "ネクセラファーマ",
       "market": "JP",
@@ -274,7 +298,7 @@
       "low_52w": 754.0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "ticker": "446A.T",
       "name": "ノースサンド",
       "market": "JP",
@@ -298,7 +322,7 @@
       "low_52w": 986.0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "ticker": "6533.T",
       "name": "Ｏｒｃｈｅｓｔｒａ　Ｈｏｌｄｉｎｇｓ",
       "market": "JP",
@@ -322,7 +346,7 @@
       "low_52w": 960.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "ticker": "4972.T",
       "name": "綜研化学",
       "market": "JP",
@@ -346,7 +370,7 @@
       "low_52w": 2540.73
     },
     {
-      "rank": 15,
+      "rank": 16,
       "ticker": "6317.T",
       "name": "北川鉄工所",
       "market": "JP",
@@ -370,7 +394,7 @@
       "low_52w": 1505.89
     },
     {
-      "rank": 16,
+      "rank": 17,
       "ticker": "6989.T",
       "name": "北陸電気工業",
       "market": "JP",
@@ -394,7 +418,7 @@
       "low_52w": 2154.0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "ticker": "3042.T",
       "name": "セキュアヴェイル",
       "market": "JP",
@@ -418,7 +442,7 @@
       "low_52w": 270.26
     },
     {
-      "rank": 18,
+      "rank": 19,
       "ticker": "6262.T",
       "name": "ＰＥＧＡＳＵＳ",
       "market": "JP",
@@ -442,7 +466,7 @@
       "low_52w": 487.06
     },
     {
-      "rank": 19,
+      "rank": 20,
       "ticker": "6145.T",
       "name": "ＮＩＴＴＯＫＵ",
       "market": "JP",
@@ -466,7 +490,7 @@
       "low_52w": 2066.1
     },
     {
-      "rank": 20,
+      "rank": 21,
       "ticker": "8237.T",
       "name": "松屋",
       "market": "JP",
@@ -490,7 +514,7 @@
       "low_52w": 1366.29
     },
     {
-      "rank": 21,
+      "rank": 22,
       "ticker": "6391.T",
       "name": "加地テック",
       "market": "JP",
@@ -514,7 +538,7 @@
       "low_52w": 3325.66
     },
     {
-      "rank": 22,
+      "rank": 23,
       "ticker": "2326.T",
       "name": "デジタルアーツ",
       "market": "JP",
@@ -538,7 +562,7 @@
       "low_52w": 3488.96
     },
     {
-      "rank": 23,
+      "rank": 24,
       "ticker": "2820.T",
       "name": "やまみ",
       "market": "JP",
@@ -562,7 +586,7 @@
       "low_52w": 3515.22
     },
     {
-      "rank": 24,
+      "rank": 25,
       "ticker": "3909.T",
       "name": "ショーケース",
       "market": "JP",
@@ -586,7 +610,7 @@
       "low_52w": 185.0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "ticker": "4286.T",
       "name": "ＣＬホールディングス",
       "market": "JP",
@@ -610,7 +634,7 @@
       "low_52w": 973.0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "ticker": "3762.T",
       "name": "テクマトリックス",
       "market": "JP",
@@ -634,7 +658,7 @@
       "low_52w": 1595.28
     },
     {
-      "rank": 27,
+      "rank": 28,
       "ticker": "4439.T",
       "name": "東名",
       "market": "JP",
@@ -656,30 +680,6 @@
       "ma50": 1029.12,
       "high_52w": 1275.0,
       "low_52w": 682.67
-    },
-    {
-      "rank": 28,
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "market": "US",
-      "currency": "USD",
-      "price": 455.87,
-      "day_chg": -3.23,
-      "ret_1m": 39.68,
-      "ret_3m": 37.87,
-      "ret_6m": 63.08,
-      "ret_1y": 136.25,
-      "ytd_chg": 154.15,
-      "rsi": 76.4,
-      "from_ath": -3.23,
-      "vol_ratio": 0.85,
-      "volatility": 0.051,
-      "score": 39.85,
-      "ma5": 462.13,
-      "ma20": 379.79,
-      "ma50": 375.38,
-      "high_52w": 471.11,
-      "low_52w": 141.67
     },
     {
       "rank": 29,
@@ -827,30 +827,6 @@
     },
     {
       "rank": 35,
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "market": "US",
-      "currency": "USD",
-      "price": 248.93,
-      "day_chg": -2.36,
-      "ret_1m": 9.9,
-      "ret_3m": 54.81,
-      "ret_6m": 83.59,
-      "ret_1y": 119.77,
-      "ytd_chg": 118.65,
-      "rsi": 60.8,
-      "from_ath": -5.79,
-      "vol_ratio": 0.9,
-      "volatility": 0.031,
-      "score": 37.12,
-      "ma5": 257.76,
-      "ma20": 236.06,
-      "ma50": 213.25,
-      "high_52w": 264.23,
-      "low_52w": 97.62
-    },
-    {
-      "rank": 36,
       "ticker": "9766.T",
       "name": "コナミグループ",
       "market": "JP",
@@ -874,7 +850,7 @@
       "low_52w": 17189.22
     },
     {
-      "rank": 37,
+      "rank": 36,
       "ticker": "2612.T",
       "name": "かどや製油",
       "market": "JP",
@@ -898,7 +874,7 @@
       "low_52w": 1264.84
     },
     {
-      "rank": 38,
+      "rank": 37,
       "ticker": "476A.T",
       "name": "辻・本郷ＩＴコンサルティング",
       "market": "JP",
@@ -922,7 +898,7 @@
       "low_52w": 1402.0
     },
     {
-      "rank": 39,
+      "rank": 38,
       "ticker": "7504.T",
       "name": "高速",
       "market": "JP",
@@ -946,7 +922,7 @@
       "low_52w": 2712.83
     },
     {
-      "rank": 40,
+      "rank": 39,
       "ticker": "3297.T",
       "name": "東武住販",
       "market": "JP",
@@ -970,7 +946,7 @@
       "low_52w": 1061.0
     },
     {
-      "rank": 41,
+      "rank": 40,
       "ticker": "6794.T",
       "name": "フォスター電機",
       "market": "JP",
@@ -992,6 +968,30 @@
       "ma50": 3793.4,
       "high_52w": 4760.0,
       "low_52w": 2484.47
+    },
+    {
+      "rank": 41,
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "market": "US",
+      "currency": "USD",
+      "price": 246.83,
+      "day_chg": -0.84,
+      "ret_1m": 8.77,
+      "ret_3m": 45.52,
+      "ret_6m": 84.48,
+      "ret_1y": 116.14,
+      "ytd_chg": 116.8,
+      "rsi": 69.8,
+      "from_ath": -6.59,
+      "vol_ratio": 0.65,
+      "volatility": 0.031,
+      "score": 34.06,
+      "ma5": 255.53,
+      "ma20": 237.05,
+      "ma50": 214.59,
+      "high_52w": 264.23,
+      "low_52w": 97.62
     },
     {
       "rank": 42,
@@ -1212,11 +1212,12 @@
   ],
   "deck": {
     "budget_man": 3000,
-    "usdjpy": 161.12,
+    "usdjpy": 161.57,
     "sets": {
       "MIX": [
-        "MRNA",
+        "3676.T",
         "4586.T",
+        "MRNA",
         "4475.T",
         "4918.T",
         "6532.T",
@@ -1229,22 +1230,22 @@
         "446A.T",
         "6533.T",
         "4972.T",
-        "6317.T",
-        "6989.T"
+        "6317.T"
       ],
       "US": [
         "MRNA",
-        "PANW",
         "SN",
-        "REGN",
-        "OKTA",
         "BIIB",
+        "PANW",
         "PTC",
+        "REGN",
         "CHTR",
-        "FTNT",
-        "CRL"
+        "CRL",
+        "OKTA",
+        "DIS"
       ],
       "JP": [
+        "3676.T",
         "4586.T",
         "4475.T",
         "4918.T",
@@ -1253,26 +1254,25 @@
         "6191.T",
         "4398.T",
         "1853.T",
-        "7552.T",
-        "4565.T"
+        "7552.T"
       ]
     },
     "stocks": [
       {
-        "ticker": "MRNA",
-        "name": "Moderna",
-        "market": "US",
-        "currency": "USD",
-        "price": 250.36,
-        "ret_1m": -0.19,
-        "ret_3m": 73.9,
-        "rsi": 73.2,
-        "score": 102.96,
-        "shares": 30,
-        "alloc_man": 118,
-        "entry_price": 244.92,
-        "stop_price": 227.78,
-        "target_price": 263.62
+        "ticker": "3676.T",
+        "name": "デジタルハーツホールディングス",
+        "market": "JP",
+        "currency": "JPY",
+        "price": 3130020864.0,
+        "ret_1m": 298097125.14,
+        "ret_3m": 296122971.33,
+        "rsi": 100.0,
+        "score": 295384532.17,
+        "shares": 0,
+        "alloc_man": 0,
+        "entry_price": 626005015.2,
+        "stop_price": 582184664.14,
+        "target_price": 939007522.8
       },
       {
         "ticker": "4586.T",
@@ -1289,6 +1289,22 @@
         "entry_price": 97.8,
         "stop_price": 90.95,
         "target_price": 132.3
+      },
+      {
+        "ticker": "MRNA",
+        "name": "Moderna",
+        "market": "US",
+        "currency": "USD",
+        "price": 238.7,
+        "ret_1m": -4.02,
+        "ret_3m": 62.72,
+        "rsi": 65.8,
+        "score": 92.86,
+        "shares": 32,
+        "alloc_man": 119,
+        "entry_price": 229.76,
+        "stop_price": 213.68,
+        "target_price": 263.62
       },
       {
         "ticker": "4475.T",
@@ -1499,168 +1515,152 @@
         "target_price": 3374.16
       },
       {
-        "ticker": "6989.T",
-        "name": "北陸電気工業",
-        "market": "JP",
-        "currency": "JPY",
-        "price": 4170.0,
-        "ret_1m": 33.01,
-        "ret_3m": 70.97,
-        "rsi": 66.7,
-        "score": 49.9,
-        "shares": 200,
-        "alloc_man": 83,
-        "entry_price": 4150.25,
-        "stop_price": 3859.73,
-        "target_price": 4835.25
-      },
-      {
-        "ticker": "PANW",
-        "name": "Palo Alto Networks",
-        "market": "US",
-        "currency": "USD",
-        "price": 455.87,
-        "ret_1m": 39.68,
-        "ret_3m": 37.87,
-        "rsi": 76.4,
-        "score": 39.85,
-        "shares": 17,
-        "alloc_man": 116,
-        "entry_price": 423.96,
-        "stop_price": 394.28,
-        "target_price": 461.69
-      },
-      {
         "ticker": "SN",
         "name": "SharkNinja",
         "market": "US",
         "currency": "USD",
-        "price": 248.93,
-        "ret_1m": 9.9,
-        "ret_3m": 54.81,
-        "rsi": 60.8,
-        "score": 37.12,
+        "price": 246.83,
+        "ret_1m": 8.77,
+        "ret_3m": 45.52,
+        "rsi": 69.8,
+        "score": 34.06,
         "shares": 31,
-        "alloc_man": 118,
-        "entry_price": 236.06,
-        "stop_price": 219.54,
+        "alloc_man": 119,
+        "entry_price": 237.05,
+        "stop_price": 220.46,
         "target_price": 258.95
-      },
-      {
-        "ticker": "REGN",
-        "name": "Regeneron Pharmaceuticals",
-        "market": "US",
-        "currency": "USD",
-        "price": 1052.01,
-        "ret_1m": 14.96,
-        "ret_3m": 34.75,
-        "rsi": 73.6,
-        "score": 30.89,
-        "shares": 7,
-        "alloc_man": 117,
-        "entry_price": 1033.59,
-        "stop_price": 961.24,
-        "target_price": 1188.63
-      },
-      {
-        "ticker": "OKTA",
-        "name": "Okta, Inc.",
-        "market": "US",
-        "currency": "USD",
-        "price": 208.56,
-        "ret_1m": 16.93,
-        "ret_3m": 25.26,
-        "rsi": 54.1,
-        "score": 29.85,
-        "shares": 36,
-        "alloc_man": 117,
-        "entry_price": 202.11,
-        "stop_price": 187.96,
-        "target_price": 227.53
       },
       {
         "ticker": "BIIB",
         "name": "Biogen",
         "market": "US",
         "currency": "USD",
-        "price": 302.15,
-        "ret_1m": 19.31,
-        "ret_3m": 39.14,
-        "rsi": 71.4,
-        "score": 29.69,
+        "price": 301.41,
+        "ret_1m": 18.95,
+        "ret_3m": 38.67,
+        "rsi": 73.6,
+        "score": 29.31,
         "shares": 24,
-        "alloc_man": 117,
-        "entry_price": 301.4,
-        "stop_price": 280.3,
-        "target_price": 346.61
+        "alloc_man": 116,
+        "entry_price": 300.03,
+        "stop_price": 279.03,
+        "target_price": 345.03
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "market": "US",
+        "currency": "USD",
+        "price": 439.12,
+        "ret_1m": 31.29,
+        "ret_3m": 17.43,
+        "rsi": 68.0,
+        "score": 29.15,
+        "shares": 17,
+        "alloc_man": 119,
+        "entry_price": 432.26,
+        "stop_price": 402.0,
+        "target_price": 461.69
       },
       {
         "ticker": "PTC",
         "name": "PTC Inc.",
         "market": "US",
         "currency": "USD",
-        "price": 196.85,
-        "ret_1m": 0.15,
-        "ret_3m": 50.52,
-        "rsi": 59.8,
-        "score": 28.47,
-        "shares": 37,
+        "price": 196.18,
+        "ret_1m": 0.02,
+        "ret_3m": 43.56,
+        "rsi": 54.9,
+        "score": 27.59,
+        "shares": 39,
         "alloc_man": 117,
-        "entry_price": 196.59,
-        "stop_price": 182.83,
-        "target_price": 226.08
+        "entry_price": 186.37,
+        "stop_price": 173.33,
+        "target_price": 214.33
+      },
+      {
+        "ticker": "REGN",
+        "name": "Regeneron Pharmaceuticals",
+        "market": "US",
+        "currency": "USD",
+        "price": 1035.6,
+        "ret_1m": 8.05,
+        "ret_3m": 30.6,
+        "rsi": 75.5,
+        "score": 26.31,
+        "shares": 7,
+        "alloc_man": 115,
+        "entry_price": 1014.17,
+        "stop_price": 943.18,
+        "target_price": 1166.3
       },
       {
         "ticker": "CHTR",
         "name": "Charter Communications",
         "market": "US",
         "currency": "USD",
-        "price": 182.07,
-        "ret_1m": 35.81,
-        "ret_3m": 24.9,
-        "rsi": 75.7,
-        "score": 27.97,
-        "shares": 45,
-        "alloc_man": 119,
-        "entry_price": 164.35,
-        "stop_price": 152.85,
-        "target_price": 193.78
-      },
-      {
-        "ticker": "FTNT",
-        "name": "Fortinet",
-        "market": "US",
-        "currency": "USD",
-        "price": 175.81,
-        "ret_1m": 42.28,
-        "ret_3m": 12.65,
-        "rsi": 73.0,
-        "score": 24.94,
-        "shares": 42,
-        "alloc_man": 118,
-        "entry_price": 174.32,
-        "stop_price": 162.12,
-        "target_price": 190.85
+        "price": 174.56,
+        "ret_1m": 28.06,
+        "ret_3m": 21.77,
+        "rsi": 74.4,
+        "score": 21.7,
+        "shares": 43,
+        "alloc_man": 117,
+        "entry_price": 169.07,
+        "stop_price": 157.24,
+        "target_price": 194.43
       },
       {
         "ticker": "CRL",
         "name": "Charles River Laboratories",
         "market": "US",
         "currency": "USD",
-        "price": 341.34,
-        "ret_1m": -1.29,
-        "ret_3m": 22.67,
-        "rsi": 53.6,
-        "score": 22.59,
-        "shares": 21,
-        "alloc_man": 115,
-        "entry_price": 340.63,
-        "stop_price": 316.79,
-        "target_price": 368.58
+        "price": 327.65,
+        "ret_1m": -4.39,
+        "ret_3m": 19.97,
+        "rsi": 49.9,
+        "score": 19.18,
+        "shares": 23,
+        "alloc_man": 116,
+        "entry_price": 311.27,
+        "stop_price": 289.48,
+        "target_price": 357.96
+      },
+      {
+        "ticker": "OKTA",
+        "name": "Okta, Inc.",
+        "market": "US",
+        "currency": "USD",
+        "price": 196.28,
+        "ret_1m": 7.7,
+        "ret_3m": 5.27,
+        "rsi": 46.6,
+        "score": 18.42,
+        "shares": 39,
+        "alloc_man": 117,
+        "entry_price": 186.47,
+        "stop_price": 173.41,
+        "target_price": 214.44
+      },
+      {
+        "ticker": "DIS",
+        "name": "Walt Disney Company (The)",
+        "market": "US",
+        "currency": "USD",
+        "price": 132.41,
+        "ret_1m": 10.66,
+        "ret_3m": 21.94,
+        "rsi": 78.9,
+        "score": 17.52,
+        "shares": 56,
+        "alloc_man": 120,
+        "entry_price": 132.32,
+        "stop_price": 123.06,
+        "target_price": 152.17
       }
     ],
-    "total_alloc_man": 2591,
-    "remaining_man": 409,
-    "max_loss_man": 181
+    "total_alloc_man": 2511,
+    "remaining_man": 489,
+    "max_loss_man": 176
   }
 }
