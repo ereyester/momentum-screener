@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12 09:10:22",
-  "total_scanned": 3618,
+  "updated_at": "2026-12-12 19:55:56",
+  "total_scanned": 3619,
   "stats": {
     "us_count": 518,
-    "jp_count": 3100,
+    "jp_count": 3101,
     "avg_score_us": -1.95,
-    "avg_score_jp": 95283.34
+    "avg_score_jp": 95252.6
   },
   "usdjpy": 161.56,
   "ranking": [
@@ -1128,7 +1128,7 @@
       "ytd_chg": 145.2,
       "rsi": 74.5,
       "from_ath": -6.64,
-      "vol_ratio": 0.84,
+      "vol_ratio": 0.85,
       "volatility": 0.051,
       "score": 30.62,
       "ma5": 452.21,
