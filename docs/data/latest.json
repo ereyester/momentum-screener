@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13 18:02:54",
+  "updated_at": "2026-12-14 07:35:53",
   "total_scanned": 3618,
   "stats": {
     "us_count": 517,
     "jp_count": 3101,
-    "avg_score_us": -1.95,
+    "avg_score_us": -1.94,
     "avg_score_jp": 95252.6
   },
-  "usdjpy": 161.56,
+  "usdjpy": 161.39,
   "ranking": [
     {
       "rank": 1,
@@ -1212,7 +1212,7 @@
   ],
   "deck": {
     "budget_man": 3000,
-    "usdjpy": 161.56,
+    "usdjpy": 161.39,
     "sets": {
       "MIX": [
         "3676.T",
@@ -1659,8 +1659,8 @@
         "target_price": 429.7
       }
     ],
-    "total_alloc_man": 2494,
-    "remaining_man": 506,
-    "max_loss_man": 175
+    "total_alloc_man": 2492,
+    "remaining_man": 508,
+    "max_loss_man": 174
   }
 }
